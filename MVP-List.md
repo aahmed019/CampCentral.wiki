@@ -1,0 +1,1 @@
+Allinterest is a clone of Pinterest. Similar to Pinterest, a user will be create boards that allow them to pin photos. Users can follow boards, and users. Additionally users should be able to like and comment on pins they want to like or comment on. Messaging between users will be an additional feature depending on the progress.

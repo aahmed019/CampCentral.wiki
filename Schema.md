@@ -16,7 +16,7 @@
 |----------|:-------------:|------:|
 | id |  integer | not null, primary key |
 | title |    string   |   not null, indexed |
-| user_id |    string   |   not null, indexed, foreign key |
+| user_id |    string   |   not null, foreign key |
 | created_at |   datetime  |  not null |
 | updated_at |   datetime  |  not null |
 
@@ -26,6 +26,7 @@
 | id |  integer | not null, primary key |
 | title |    string   |   not null, indexed |
 | img_url |    string   |   not null |
-| user_id |    integer   |   not null, indexed, foreign key |
+| user_id |    integer   |   not null, foreign key |
+| board_id|    integer   |   not null, foreign key |
 | created_at |   datetime  |  not null |
 | updated_at |   datetime  |  not null |

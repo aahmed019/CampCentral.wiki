@@ -1,1 +1,1 @@
-Welcome to the Allinterest wiki!
+Welcome to the CampAli wiki!

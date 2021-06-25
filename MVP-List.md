@@ -1,5 +1,3 @@
-Aliterest is a clone of Pinterest. Similar to Pinterest, a user will be create boards that allow them to pin photos. Users can follow boards, and users. Additionally users should be able to like and comment on pins they want to like or comment on. Messaging between users will be an additional feature depending on the progress.
-
 ### 1. Online Heroku hosting (1/2 day)
 
 ### 2) Authentication (Login, Logout, Demo Account, 1 day)
@@ -12,18 +10,15 @@ Aliterest is a clone of Pinterest. Similar to Pinterest, a user will be create b
 > * A logged in user have a profile page of their own
 > * Profile page will hold their boards and follows
 
-### 4) Following (2 day)
-> * A user can follow another user
-> * A user can be followed by other users
-> * A user can follow board of a user
+### 4) Search for camping areas(2 day)
+> * A user can search for camping spots
+> * Uses Google Maps to find the camping spots
 
-### 5) Creating Pins/Boards (2 day)
-> * Logged in users can create pins
-> * Pins need a title, picture, and description
-> * Pins can be attached to boards
-> * Boards can hold a collection of pins 
-
-### 6) Commenting/Liking (2 day)
-> * Logged in users can comment/like pins
+### 5) Booking (2 day)
+> * Users can book camping spots
+> * The bookings are saved to the user's profile page
+ 
+### 6) Reviews (2 day)
+> * A spot can be reviewed by a user
 
 ### 7) Production README (1/2 day)

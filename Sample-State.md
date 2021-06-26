@@ -35,6 +35,23 @@
              joined: "July 2021"
           }
         },
+        reviews: {
+          1: {
+             id: 1,
+             title: "Great Trip!",
+             body: "I really enjoyed the trip",
+             location_id: 1,
+             user_id: 1
+          },
+          2: {
+             id: 2,
+             title: "Amazing Host!",
+             body: "Host really made the trip fun and exciting",
+             location_id: 1,
+             user_id: 2
+          }
+        },
+        
 
         
 }

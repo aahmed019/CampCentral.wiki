@@ -8,7 +8,7 @@
 
 ### 3) Profile page (1 day)
 > * A logged in user have a profile page of their own
-> * Profile page will hold their boards and follows
+> * Profile page will their trips and bookings
 
 ### 4) Search for camping areas(2 day)
 > * A user can search for camping spots

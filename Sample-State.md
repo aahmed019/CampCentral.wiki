@@ -1,0 +1,49 @@
+```javascript
+{
+    entities: {
+        users: {
+          1: {
+             id: 1,
+             email: "ali@fakeemail.com",
+             fname: "Ali",
+             lname: "Ahmed",
+             joined: "July 2021"
+          },
+          2: {
+             id: 2,
+             email: "justin@fakeemail.com",
+             fname: "Justin",
+             lname: "Academy",
+             joined: "July 2021"
+          }
+        },
+        locations: {
+          1: {
+             id: 1,
+             title: "Trekking Bear Mountain",
+             desc: "Hiking bear mountain with a professional hiker",
+             longitude: 'long_coords',
+             latitude: 'lat_coords',
+             images: ["pic1", "pic2", ...],
+             host_id: 2
+          },
+          2: {
+             id: 2,
+             email: "justin@fakeemail.com",
+             fname: "Justin",
+             lname: "Academy",
+             joined: "July 2021"
+          }
+        },
+
+        
+}
+
+
+
+
+
+```
+
+
+

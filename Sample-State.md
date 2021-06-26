@@ -51,7 +51,17 @@
              user_id: 2
           }
         },
-        
+        ui: {
+          
+
+        },
+        session: {
+             currentUser: 1,
+             
+        },
+        errors: {
+
+        }
 
         
 }

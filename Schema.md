@@ -20,6 +20,7 @@
 | images |  array  |   not null |
 | longitude |    string   |   not null |
 | latitude | string | not null |
+| host_id |    integer   |   not null, foreign key |
 | created_at |   datetime  |  not null |
 | updated_at |   datetime  |  not null |
 

@@ -1,1 +1,1 @@
-Welcome to the CampAli wiki!
+Welcome to the CampCentral wiki!

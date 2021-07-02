@@ -17,14 +17,16 @@ The following routes determine the structure of the single page web app based on
 
 * `/`
     * Splash
-    * Search (Applies to both logged in and logged out users)
+    * SearchBar (Applies to both logged in and logged out users)
         * Location
         * Dates
         * Guests number
 
 * `/search`
+    * SearchBar
     * MapAPI
     * Results
+        * locationIndexItem
 
 * `/search/locations/:locationId`
     * Location Information

@@ -7,7 +7,9 @@
         * NavBar
             * NavLinks
             * CurrentUser
-        * components
+            * Logout button if logged in
+        * Main Component
+            * Locations index
         * Footer
 
 ***
@@ -47,3 +49,12 @@ The following routes determine the structure of the single page web app based on
         * saved
 * `search/locations/:locationId/book`
     * BookingForm
+
+* `locations/new`
+    * CreateLocationForm
+
+* `locations/:location_id/edit`
+    * EditLocationForm
+
+* `locations/:location_id`
+    * LocationShowPage

@@ -27,7 +27,7 @@
 | created_at |   datetime  |  not null |
 | updated_at |   datetime  |  not null |
 
-* indexed on
+* indexed on `host_id`
 * `host_id` references `users`
 
 ## `Reservations`
@@ -59,5 +59,7 @@
 | created_at |   datetime  |  not null |
 | updated_at |   datetime  |  not null |
 
+* indexed on `author_id`
+* indexed on `location_id `
 * `author_id` references `users`
 * `location_id ` references `locations`

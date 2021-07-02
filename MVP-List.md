@@ -1,24 +1,30 @@
 ### 1. Online Heroku hosting (1/2 day)
 
-### 2) Authentication (Login, Logout, Demo Account, 1 day)
-> * A demo account is there to login with seeded data
-> * Users can create an account
-> * Users can sign into their accounts
-> * Users cannot access certain pages/actions unless logged in
+### 2) Splash/Authentication (1 day)
+> * Navigating to the root differs based on whether the user is logged in or not.
+> * Users can sign up for a new account or sign into their existing account.
+> * Users can can use a demo account with  full access to experience the application.
+> * Logged in users can create, edit, or delete their hosted locations.
 
-### 3) Profile page (1 day)
-> * A logged in user have a profile page of their own
-> * Profile page will their trips and reservations
+### 3) Locations (2 day)
+> * A location spot can be created by a user.
+> * A location spot can be edited by the host user.
+> * A location spot can be reviewed by a user.
+> * A location will have activities that can be done in the area.
 
-### 4) Search for camping areas(2 day)
-> * A user can search for camping spots
-> * Uses Google Maps to find the camping spots
+### 4) Reviews (2 day)
+> * Logged in users can create a review for a location.
+> * Logged in users can edit/delete their own review.
 
-### 5) Booking (2 day)
-> * Users can book camping spots
-> * The bookings are saved to the user's profile page
- 
-### 6) Reviews (2 day)
-> * A spot can be reviewed by a user
+### 5) Search for camping areas(2 day)
+> * A user can search for camping spots based off year.
+> * Searched camp sites will be displayed as index items with descriptions.
+> * Users can use Google Maps to search for camping spots based off location.
+> * Through Google Maps, users will be able to see camping spots.
+
+### 6) Booking (2 day)
+> * Logged in users can book a camping spot.
+> * Booked users can delete or edit their booking.
+> * Spots that are already booked will not be available to users.
 
 ### 7) Production README (1/2 day)

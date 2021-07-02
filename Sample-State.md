@@ -52,15 +52,14 @@
           }
         },
         ui: {
-          
-
+          loading: false,
+          modal: "signup" //When the user is not logged in and tries to book a location
         },
         session: {
-             currentUser: 1,
-             
+             currentUserID: 1,
         },
         errors: {
-
+             login: ["Invalid Username or Password"],  
         }
 
         

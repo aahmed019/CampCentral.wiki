@@ -20,7 +20,7 @@
 | id |  integer | not null, primary key |
 | title |    string   |   not null|
 | description |    text   |   not null |
-| images |  array  |   not null |
+| price |  integer |   not null |
 | longitude |    string   |   not null |
 | latitude | string | not null |
 | host_id |    integer   |   not null, foreign key |

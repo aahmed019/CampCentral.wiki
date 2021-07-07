@@ -29,8 +29,8 @@
 
 ### `Reviews`
 
-* `GET /api/locations/:location_id/reviews` - index reviews for a post
-* `POST /api/user_id/locations/:location_id/reviews` - a user can create a review
-* `PATCH /api/user_id/locations/:location_id/reviews` - a user can update their review
-* `DELETE /api/user_id/locations/:location_id/reviews` - a user can delete their review
+* `GET /api/locations/:location_id/reviews` - index reviews for a location
+* `POST /api/locations/:location_id/reviews` - a user can create a review
+* `PATCH /api/reviews/:review_id` - a user can update their review
+* `DELETE /api/reviews/:review_id` - a user can delete their review
 

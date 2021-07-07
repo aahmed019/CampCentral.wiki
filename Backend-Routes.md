@@ -29,7 +29,7 @@
 
 ### `Reviews`
 
-* `GET /api/locations/:id/reviews` - logs in a user
+* `GET /api/locations/:location_id/reviews` - index reviews for a post
 * `POST /api/user_id/locations/:location_id/reviews` - a user can create a review
 * `PATCH /api/user_id/locations/:location_id/reviews` - a user can update their review
 * `DELETE /api/user_id/locations/:location_id/reviews` - a user can delete their review

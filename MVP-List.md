@@ -1,6 +1,6 @@
 ### 1. Online Heroku hosting (1/2 day)
 
-### 2) Splash/Authentication (1 day)
+### 2) Splash/Authentication (2 day)
 > * Navigating to the root differs based on whether the user is logged in or not.
 > * Users can sign up for a new account or sign into their existing account.
 > * Users can can use a demo account with  full access to experience the application.

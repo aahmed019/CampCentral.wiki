@@ -7,9 +7,8 @@
 > * Logged in users can create, edit, or delete their hosted locations.
 
 ### 3) Locations (2 day)
-> * A location spot can be created by a user.
-> * A location spot can be edited by the host user.
-> * A location spot can be reviewed by a user.
+> * The index of the locations will be displayed on the splash page.
+> * A location spot can be viewed by a user.
 > * A location will have activities that can be done in the area.
 
 ### 4) Reviews (2 day)

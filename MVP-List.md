@@ -16,7 +16,6 @@
 > * Logged in users can edit/delete their own review.
 
 ### 5) Search for camping areas(2 day)
-> * A user can search for camping spots based off year.
 > * Searched camp sites will be displayed as index items with descriptions.
 > * Users can use Google Maps to search for camping spots based off location.
 > * Through Google Maps, users will be able to see camping spots.
